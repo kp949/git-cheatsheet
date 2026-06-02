@@ -96,3 +96,12 @@ Example:
 grep "hello" file.txt
 ```
 
+## chmod
+
+Changes file permissions.
+
+Example:
+
+```bash
+chmod 755 script.sh
+
