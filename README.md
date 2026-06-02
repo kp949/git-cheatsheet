@@ -86,3 +86,13 @@ Example:
 cat README.md
 ```
 
+## grep
+
+Searches for text patterns in files.
+
+Example:
+
+```bash
+grep "hello" file.txt
+```
+
