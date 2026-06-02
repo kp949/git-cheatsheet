@@ -1,10 +1,23 @@
 # Linux and Git Cheat Sheet
 
 | Command | Description |
-|---------|-------------|
+|----------|-------------|
 | pwd | Display current working directory |
 | ls | List files and directories |
 | cd | Change directory |
+| mkdir | Create a directory |
+| rm | Remove files |
+| cp | Copy files |
+| mv | Move or rename files |
+| cat | Display file contents |
+| grep | Search text patterns |
+| chmod | Change permissions |
+| git init | Initialize repository |
+| git status | Show repository status |
+| git add | Stage changes |
+| git commit | Create commit |
+| git push | Push to GitHub |
+
 
 ## pwd
 
