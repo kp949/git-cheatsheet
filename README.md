@@ -1,25 +1,20 @@
-\# Linux and Git Cheat Sheet
+# Linux and Git Cheat Sheet
 
+| Command | Description |
+|---------|-------------|
+| pwd | Display current working directory |
+| ls | List files and directories |
+| cd | Change directory |
 
-
-\## pwd
+## pwd
 
 Displays the current working directory.
 
 Example:
 
 ```bash
-
 pwd
-
 ```
-
-| Command | Description |
-
-|---------|-------------|
-
-| pwd | Display current working directory |
-
 
 ## ls
 
@@ -31,5 +26,12 @@ Example:
 ls
 ```
 
-| ls | List files and directories |
+## cd
 
+Changes the current directory.
+
+Example:
+
+```bash
+cd Documents
+```
