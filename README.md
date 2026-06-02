@@ -104,7 +104,7 @@ Example:
 
 ```bash
 chmod 755 script.sh
-
+```
 
 ## git init
 
@@ -114,5 +114,45 @@ Example:
 
 ```bash
 git init
+```
+
+## git status
+
+Shows the current status of the repository.
+
+Example:
+
+```bash
+git status
+```
+
+## git add
+
+Stages files for the next commit.
+
+Example:
+
+```bash
+git add README.md
+```
+
+## git commit
+
+Creates a commit containing staged changes.
+
+Example:
+
+```bash
+git commit -m "Update README"
+```
+
+## git push
+
+Pushes commits to GitHub.
+
+Example:
+
+```bash
+git push origin main
 ```
 
