@@ -56,3 +56,13 @@ Example:
 rm file.txt
 ```
 
+## cp
+
+Copies files or directories.
+
+Example:
+
+```bash
+cp file.txt backup.txt
+```
+
