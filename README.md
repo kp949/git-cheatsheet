@@ -66,3 +66,23 @@ Example:
 cp file.txt backup.txt
 ```
 
+## mv
+
+Moves or renames files.
+
+Example:
+
+```bash
+mv oldname.txt newname.txt
+```
+
+## cat
+
+Displays the contents of a file.
+
+Example:
+
+```bash
+cat README.md
+```
+
