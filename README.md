@@ -35,3 +35,14 @@ Example:
 ```bash
 cd Documents
 ```
+
+## mkdir
+
+Creates a new directory.
+
+Example:
+
+```bash
+mkdir projects
+```
+
