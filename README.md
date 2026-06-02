@@ -4,11 +4,27 @@
 
 \## pwd
 
+
+
 Displays the current working directory.
 
 
 
 Example:
 
+
+
+```bash
+
 pwd
+
+```
+
+
+
+| Command | Description |
+
+|---------|-------------|
+
+| pwd | Display current working directory |
 
