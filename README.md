@@ -46,3 +46,13 @@ Example:
 mkdir projects
 ```
 
+## rm
+
+Removes files or directories.
+
+Example:
+
+```bash
+rm file.txt
+```
+
