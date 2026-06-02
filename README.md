@@ -105,3 +105,14 @@ Example:
 ```bash
 chmod 755 script.sh
 
+
+## git init
+
+Initializes a new Git repository.
+
+Example:
+
+```bash
+git init
+```
+
